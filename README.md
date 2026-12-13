@@ -67,16 +67,16 @@ outputs/             generated dashboard, metrics, model card
 ## Dashboard screenshots
 
 ### Dataset and metrics
-![Dataset overview](Screenshots/01_dataset_overview.png)
-![Metrics tables](Screenshots/02_metrics_tables.png)
+![Dataset overview](model_card_dashboard/Screenshots/01_dataset_overview.png)
+![Metrics tables](model_card_dashboard/Screenshots/02_metrics_tables.png)
 
 ### Curves
-![ROC and PR curves](Screenshots/03_roc_pr_curves.png)
+![ROC and PR curves](model_card_dashboard/Screenshots/03_roc_pr_curves.png)
 
 ### Confusion matrices
-![Default threshold](Screenshots/04_confusion_default.png)
-![Tuned threshold](Screenshots/05_confusion_tuned.png)
+![Default threshold](model_card_dashboard/Screenshots/04_confusion_default.png)
+![Tuned threshold](model_card_dashboard/Screenshots/05_confusion_tuned.png)
 
 ### Comparison and analysis
-![Metric bar and cost charts](Screenshots/06_metrics_bar_cost_chart.png)
-![Analysis](Screenshots/07_analysis.png)
+![Metric bar and cost charts](model_card_dashboard/Screenshots/06_metrics_bar_cost_chart.png)
+![Analysis](model_card_dashboard/Screenshots/07_analysis.png)
